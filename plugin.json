@@ -1,8 +1,8 @@
 {
   "name": "antigravity-hagemi-theme",
   "displayName": "哈Gemi 主题套件",
-  "version": "1.0.0",
-  "description": "面向 Antigravity 的哈Gemi（HaGemi）主题插件，收录「午夜印画」（深/浅）与「午夜列车」（深）三套配色与动态壁纸，配备专属代码高亮与聊天输入框十二表情互动探头。",
+  "version": "1.1.0",
+  "description": "面向 Antigravity 的哈Gemi（HaGemi）主题插件，收录「午夜印画」（深/浅）、「午夜列车」（深）与纯净无底图的「Q版极简」（深/浅）五套预设，全系配备聊天输入框十二表情互动探头。",
   "author": {
     "name": "PorisRora",
     "url": "https://github.com/PorisRora"

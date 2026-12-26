@@ -2,7 +2,7 @@
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-ff4d84.svg)](LICENSE) [![Antigravity Plugin](https://img.shields.io/badge/Antigravity-Theme_Plugin-6cf2ea.svg)](plugin.json)
 
-面向 **Antigravity** 的第三方社区角色主题插件，收录 **「哈Gemi · 午夜印画」（深 / 浅）** 与 **「哈Gemi · 午夜列车」（深）** 三套原创配色、动态壁纸、专属代码高亮，以及贴合聊天输入框上沿的 **12 表情动态互动 Q 版探头**。
+面向 **Antigravity** 的第三方社区角色主题插件，收录 **「哈Gemi · 午夜印画」（深 / 浅）**、**「哈Gemi · 午夜列车」（深）** 与纯净无底图的 **「哈Gemi · Q版极简」（深 / 浅）** 共五套原创预设，配备专属代码高亮，以及贴合聊天输入框上沿的 **12 表情动态互动 Q 版探头**。
 
 ![哈Gemi 主题预览](https://raw.githubusercontent.com/PorisRora/antigravity-hagemi-theme/main/docs/preview.png)
 
@@ -25,6 +25,12 @@
 | **哈Gemi · 午夜印画** | 浅色 (`light`) | 暖和纸米白 `#fff8ef` + 绯红点缀、折纸飞燕与纸飞机 Q 版主页、柔和水彩聊天底图 |
 | **哈Gemi · 午夜印画** | 深色 (`dark`) | 午夜深紫 `#0d0a24` + 霓虹绯粉 + 星金代码高亮、星月夜景主页与聊天暗幕 |
 | **哈Gemi · 午夜列车** | 深色 (`dark`) | 深海夜蓝 `#0c1424` + 暖琥珀灯效、移动星光大桥列车与专属**车长帽 Q 版**探头 |
+| **哈Gemi · Q版极简** | 浅色 (`light`) | 纯净暖和纸 `#fff8ef` 零背景插画干扰、仅保留主页读书 Q 版星图与输入框 12 表情 Q 版 |
+| **哈Gemi · Q版极简** | 深色 (`dark`) | 纯净午夜深紫 `#0d0a24` 零背景插画干扰、仅保留主页读书 Q 版星图与输入框 12 表情 Q 版 |
+
+### 纯净版「哈Gemi · Q版极简」预览
+
+![哈Gemi Q版极简预览](https://raw.githubusercontent.com/PorisRora/antigravity-hagemi-theme/main/docs/chibi-minimal-preview.png)
 
 ### 交互与细节亮点
 - **全比例无断层适配**：主页与聊天壁纸覆盖 `21:9` 超宽屏、`16:9`、`4:3`、`1:1` 及窄分屏视口，无底边硬切线，主页欢迎语自动错开人物双瞳。
@@ -62,7 +68,7 @@ git clone https://github.com/PorisRora/antigravity-hagemi-theme.git ~/.gemini/co
 ## 启用与推荐设置
 
 1. **应用主题**：打开 Antigravity 的 **Plugins / Customizations** 页面找到 **「哈Gemi 主题套件」**，点击任意预设卡片上的 **Apply**（如果列表未立即刷新，重启一次客户端即可）。
-2. **随时切换或还原**：前往 **Settings → Appearance → Preset**，在 **哈Gemi · 午夜印画**（随深浅模式自动成对切换）与 **哈Gemi · 午夜列车** 之间切换，或随时切回 `Default`。
+2. **随时切换或还原**：前往 **Settings → Appearance → Preset**，在 **哈Gemi · 午夜印画**（深/浅）、**哈Gemi · 午夜列车**（深）与 **哈Gemi · Q版极简**（深/浅）之间切换，或随时切回 `Default`。
 3. **最佳观感建议**：
    - 推荐在 **Settings → Appearance** 中**关闭 Strong contrast（强对比度）**。强对比度模式会在整个壁纸层上方叠加一层系统 55% 雾面遮罩，导致输入框上的 Q 版小人显得偏灰；本主题已在 Q 版下方内置了柔和的阅读遮罩，关闭强对比度即可同时获得“正文清晰护眼 + Q 版 100% 鲜亮”。
    - 新建 **New chat** 可预览主页壁纸，进入任意对话即可看到输入框上沿的动态 Q 版探头。
@@ -77,17 +83,22 @@ antigravity-hagemi-theme/
 ├── README.md                                # 使用说明
 ├── LICENSE                                  # CC BY-NC-SA 4.0 协议
 ├── docs/
-│   ├── preview.png                          # 三套主题预览图
+│   ├── preview.png                          # 三套全幅插画主题预览图
+│   ├── chibi-minimal-preview.png            # Q版极简深浅双色预览图
 │   └── chibi-demo.gif                       # 输入框动态 Q 版演示 GIF
 ├── themes/
 │   ├── hagemi-midnight-print-dark.json      # 哈Gemi · 午夜印画（深色）
 │   ├── hagemi-midnight-print-light.json     # 哈Gemi · 午夜印画（浅色）
-│   └── hagemi-midnight-train-dark.json      # 哈Gemi · 午夜列车（深色）
+│   ├── hagemi-midnight-train-dark.json      # 哈Gemi · 午夜列车（深色）
+│   ├── hagemi-chibi-minimal-dark.json       # 哈Gemi · Q版极简（深色）
+│   └── hagemi-chibi-minimal-light.json      # 哈Gemi · Q版极简（浅色）
 └── assets/
     ├── logo.png
     ├── midnight-print-dark-{home,chat,column}.svg
     ├── midnight-print-light-{home,chat,column}.svg
-    └── midnight-train-dark-{home,chat,column}.svg
+    ├── midnight-train-dark-{home,chat,column}.svg
+    ├── chibi-minimal-dark-{home,column}.svg
+    └── chibi-minimal-light-{home,column}.svg
 ```
 
 ---

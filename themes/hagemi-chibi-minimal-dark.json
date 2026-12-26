@@ -1,0 +1,57 @@
+{
+  "id": "hagemi-chibi-minimal-dark",
+  "label": "哈Gemi · Q版极简",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d0a24",
+    "foreground": "#fff4ec",
+    "primary": "#ff4d84",
+    "primaryForeground": "#140519",
+    "codeForeground": "#ffd466",
+    "sidebar": "#130f2f",
+    "card": "#1a163b",
+    "homeGlow": "#ff146444",
+    "border": "#f2bfda26",
+    "cardBorder": "#ff4d8462",
+    "link": "#6cf2ea",
+    "success": "#70e8be",
+    "warning": "#ffd466",
+    "error": "#ff7c94",
+    "sidebarStrong": "#09071a",
+    "cardStrong": "#211b47",
+    "borderStrong": "#ecbbd666",
+    "cardBorderStrong": "#ff4d84a6"
+  },
+  "syntax": {
+    "comment": "#b2a7c4",
+    "punctuation": "#d4c5d7",
+    "property": "#dbb8ef",
+    "deleted": "#ff8c97",
+    "inserted": "#77e3bc",
+    "tag": "#ff91ac",
+    "constant": "#fcb886",
+    "number": "#f7aaee",
+    "string": "#f6d197",
+    "attrName": "#9fe2df",
+    "builtin": "#a4ccff",
+    "operator": "#ffabbb",
+    "variable": "#fff3ee",
+    "attrValue": "#f6d197",
+    "keyword": "#ff91ac",
+    "function": "#88e5ec",
+    "className": "#9fe2df",
+    "regex": "#77e3bc"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/chibi-minimal-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/chibi-minimal-dark-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
