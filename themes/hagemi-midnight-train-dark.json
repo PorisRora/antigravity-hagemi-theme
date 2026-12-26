@@ -1,0 +1,62 @@
+{
+  "id": "hagemi-midnight-train-dark",
+  "label": "哈Gemi · 午夜列车",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c1424",
+    "foreground": "#fff3da",
+    "primary": "#ffc979",
+    "primaryForeground": "#2d1a10",
+    "codeForeground": "#91e2e8",
+    "sidebar": "#10192e",
+    "card": "#17243a",
+    "homeGlow": "#f9a64a2b",
+    "border": "#f9d6ac2a",
+    "cardBorder": "#ffb76c52",
+    "link": "#ffd797",
+    "success": "#76dcbc",
+    "warning": "#ffb47b",
+    "error": "#ff93a1",
+    "sidebarStrong": "#090f1f",
+    "cardStrong": "#111c30",
+    "borderStrong": "#f9d6ac66",
+    "cardBorderStrong": "#ffb76ca8"
+  },
+  "syntax": {
+    "comment": "#a5b3c9",
+    "punctuation": "#d3d8e1",
+    "property": "#c3bffe",
+    "deleted": "#ff93a1",
+    "inserted": "#76dcbc",
+    "tag": "#ffa5ad",
+    "constant": "#efba87",
+    "number": "#ecc2ff",
+    "string": "#9ee2d4",
+    "attrName": "#fdd991",
+    "builtin": "#90ceff",
+    "operator": "#ffd3a6",
+    "variable": "#fff3da",
+    "attrValue": "#9ee2d4",
+    "keyword": "#ffa5ad",
+    "function": "#85e5f1",
+    "className": "#fdd991",
+    "regex": "#76dcbc"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/midnight-train-dark-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/midnight-train-dark-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/midnight-train-dark-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

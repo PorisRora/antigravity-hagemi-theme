@@ -1,0 +1,62 @@
+{
+  "id": "hagemi-midnight-print-light",
+  "label": "哈Gemi · 午夜印画",
+  "mode": "light",
+  "seeds": {
+    "background": "#fff8ef",
+    "foreground": "#281e39",
+    "primary": "#af2750",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#563990",
+    "sidebar": "#fbf1e5",
+    "card": "#fffdf9",
+    "homeGlow": "#e6666b25",
+    "border": "#58263e28",
+    "cardBorder": "#a8405844",
+    "link": "#903050",
+    "success": "#076454",
+    "warning": "#844807",
+    "error": "#b42941",
+    "sidebarStrong": "#f3e4d3",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#56253c60",
+    "cardBorderStrong": "#9b2a4a99"
+  },
+  "syntax": {
+    "comment": "#695c70",
+    "punctuation": "#554463",
+    "property": "#5b3b96",
+    "deleted": "#b42941",
+    "inserted": "#076454",
+    "tag": "#a22350",
+    "constant": "#933247",
+    "number": "#783091",
+    "string": "#805000",
+    "attrName": "#824600",
+    "builtin": "#2c5588",
+    "operator": "#882458",
+    "variable": "#281e39",
+    "attrValue": "#805000",
+    "keyword": "#a22350",
+    "function": "#05626d",
+    "className": "#824600",
+    "regex": "#076454"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/midnight-print-light-home.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/midnight-print-light-chat.svg",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chatColumn": {
+      "src": "assets/midnight-print-light-column.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
