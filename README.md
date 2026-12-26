@@ -1,5 +1,7 @@
 # 哈Gemi 主题套件 · Antigravity HaGemi Theme
 
+[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC_BY--NC--SA_4.0-ff4d84.svg)](LICENSE) [![Antigravity Plugin](https://img.shields.io/badge/Antigravity-Theme_Plugin-6cf2ea.svg)](plugin.json)
+
 面向 **Antigravity** 的第三方社区角色主题插件，收录 **「哈Gemi · 午夜印画」（深 / 浅）** 与 **「哈Gemi · 午夜列车」（深）** 三套原创配色、动态壁纸、专属代码高亮，以及贴合聊天输入框上沿的 **12 表情动态互动 Q 版探头**。
 
 ![哈Gemi 主题预览](docs/preview.png)
