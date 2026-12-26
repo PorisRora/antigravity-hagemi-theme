@@ -4,13 +4,13 @@
 
 面向 **Antigravity** 的第三方社区角色主题插件，收录 **「哈Gemi · 午夜印画」（深 / 浅）** 与 **「哈Gemi · 午夜列车」（深）** 三套原创配色、动态壁纸、专属代码高亮，以及贴合聊天输入框上沿的 **12 表情动态互动 Q 版探头**。
 
-![哈Gemi 主题预览](docs/preview.png)
+![哈Gemi 主题预览](https://raw.githubusercontent.com/PorisRora/antigravity-hagemi-theme/main/docs/preview.png)
 
 ---
 
 ## 输入框 12 表情动态 Q 版
 
-![哈Gemi 动态 Q 版演示](docs/chibi-demo.gif)
+![哈Gemi 动态 Q 版演示](https://raw.githubusercontent.com/PorisRora/antigravity-hagemi-theme/main/docs/chibi-demo.gif)
 
 - **双形态贴框陪伴**：聊天输入框上沿常驻粗线萌系画风的哈Gemi（**午夜列车**预设配专属**车长帽 + 金色流光**），双爪 0px 贴合输入框边缘，并随头身动作轻轻按压微动。
 - **同步“躲框换脸”动画**：内置 **12 种独立分层表情**（微笑、星星眼、俏皮眨眼、大笑、鼓腮、惊讶、委屈、害羞、得意、发呆小口水、打哈欠、安睡）。每 9 秒一拍，停留露脸期间表情保持稳定不突兀闪切，仅在缩回输入框背后、只露猫耳和爪子时悄悄切换下一张表情，再轻弹探头露出新神态。
